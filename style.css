@@ -1,0 +1,246 @@
+/* general page styling*/
+body {
+     font-family: 'Inter', sans-serif;
+     line-height: 1.6;
+     margin: 0;
+     
+     background: #422121, #363b68;
+     color:var(---text-dark);
+     min-height: 100vh;
+}
+.tech{
+    color: whitesmoke;
+    font-size: 1000;
+    font-weight: 800;
+}
+
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+ h1, p{
+    color: rgb(209, 205, 209);
+    display: flex;
+    justify-content: center;
+
+}
+p{
+    color: black;
+    justify-content: left;
+}
+.navbar{
+   background-color: #5c4375;
+   box-shadow: 0 1px 3px 0 rgba(172, 165, 165, 0.1);
+   position: sticky;
+   top: 0;
+   z-index: 100; 
+   
+}
+.nav-flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: right;
+}
+.navbar a{
+    font-weight: 600;
+    
+    transition: color 0.2s;
+    font-size: 0.95rem;
+}
+.navbar a:hover{
+    color: var(--primary-color);
+}
+.btn-nav{
+    background-color: var(--primary-color);
+    color:white !important;
+    padding: 10px 20px;
+    border-radius: 99px;
+    transition: transform 0,2s;
+}
+.btn-nav:hover{
+    background-color: var(--primary-color);
+    transform: translateY(-1px);
+}
+.page-content{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 600px;
+    background-color: #e8e6e6;
+    margin-top: 40px;
+    margin-bottom: 40px;
+
+}
+.form-wrapper{
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    width: 100%;
+    max-width: 500px;
+}
+.form-header h1{
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    color: var(---text-dark);
+}
+.input-group{
+    margin-bottom: 0px;
+}
+.input-group label{
+    
+    margin-top: 0px;
+    font-family: 600;
+    font-size: 0.9rem;
+    color: #374151;
+}
+.input-group input,
+.input-group select{
+    
+    padding: 12px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s;
+    font-family: inherit;
+}
+.input-group input:focus,
+.input-group select:focus{
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.terms{
+    font-size: 0.7rem;
+    color: var(---text-light);
+    text-align: center;
+    margin-top: 20px;
+}
+.terms a{
+    
+    text-decoration: underline;
+}
+
+main,  nav, footer{
+    max-width: 800px;
+    margin: 0 auto;
+    background:#f9f6f6;
+    padding: 20px 40px;
+}
+
+main{
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    min-height: 400px;
+}
+header{
+    text-align: center;
+    border-bottom: 4px solid #3f5d51;
+}
+nav{
+    background: #254444;
+    padding: 0;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    background-color: #333;
+    overflow: hidden;
+    display: flex;
+    justify-content: left;
+}
+
+nav li{
+    float: left;
+}
+
+
+nav li a{
+    display: block;
+    color: #e6edf3;
+    text-align: center;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition:  0.3s;
+}
+
+nav li a:hover{
+    background-color: #58a6ff;
+    color: #161b22;
+}
+h1,h2,h3{
+    color: #1e0933;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+td{
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    
+}
+th{
+    background-color: #1e0933;
+    color: white;
+    text-align: left;
+    padding: 15px;
+}
+
+tr:hover{
+    background-color: #d7d6d6;
+}
+
+input[type=text], input[type=email], selct, textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    display: inline-block;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+input:focus, textarea:focus{
+    border-color: #58a6ff;
+    outline: none;
+}
+
+button[type=submit]{
+    width: 100%;
+    background-color: #2a2844;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border: none;
+    border-radius:6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button[type=submit]:hover{
+    background-color: #1e2672;
+}
+
+.hidden{
+    display: none;
+}

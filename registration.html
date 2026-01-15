@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <tittle> </tittle>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-flex">
+            <div class="tech">TechConference<span class="highlight">2026</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="schedule.html">Agenda and Speakers</a></li>
+                    <li><a href="registration.html">Register Now</a></li>
+                    <li><a href="contact.html" >Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container page-content">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>Secure Your Spot</h1>
+                <p>Join 5,000+ developers for the event of the year.</p>
+            </div>
+
+            <div id="successMessage"></div>
+            <form  id="registrationForm" >
+                <div class="input-group">
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="string" id="fullname" name="fullname" required>
+                </div>
+                <div class="input-group">
+                    <label for="email"> Email Address:</label><br>
+                    <input type="email" id="email" name="email" required><br><br>
+                </div>
+                <div class="input-group">
+                    <label for="diet">Dietary Preference:</label><br>
+                    <select id="diet" name="diet" required>
+                        <option value="none">None</option>
+                        <option value="vegetarian">Vegetarian</option>
+                        <option value="vegan">Vegan</option>
+                        <option value="gluten-free"> Gluten Free</option> 
+                    </select><br><br>
+                </div>
+                <div class="input-group">
+                    <p>Select Ticket Type: </p>
+                    <input type="radio" id="full" name="ticket_type" value="full_pass">
+                   <label type="full" aria-required=""> Full Day Pass (5000frs)</label><br>
+                </div>
+                <div class="input-group">
+                    <input type="radio" id="half" name="ticket_type" name="half_pass">
+                    <label type="half" aria-required="">Half Day Pass(3000frs)</label><br><br>
+                </div>
+                <div class="input-group">
+                   <input type="checkbox" id="newsletter" name="subscribe" checked>
+                   <label for="newsletter">Sign me up for the Newsletter</label><br><br>
+                </div>
+                <div class="input-group">
+                    <label for="comments">Expectations:</label><br>
+                   <textarea id="comments" name="comments" rows="4" cols="50" placeholder="what do you hope to learn"></textarea><br><br>
+
+                </div>
+
+                <button type="submit"  class="btn-primary">Complete registration &rarr;</button>
+                
+                <p class="terms">By clicking confirm, you agree to our<a href="terms.html">Terms of Service</a>.</p>
+           </form>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
